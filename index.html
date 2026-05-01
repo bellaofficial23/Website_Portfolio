@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Creative technology portfolio by Isabella De Oliveira for Silverside, featuring AI film, image, video, and custom cursor experiments."
+    />
+    <title>Isabella De Oliveira | Silverside Creative Technology Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-noise" aria-hidden="true"></div>
+    <div class="cursor" aria-hidden="true">
+      <img src="1.Normal.png" alt="" />
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Back to top" data-cursor="click">
+        <span class="brand-mark"></span>
+        <span>
+          Isabella<br />
+          <span class="brand-last-name">De Oliveira</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#film" data-cursor="click">Film</a>
+        <a href="#stills" data-cursor="click">Stills</a>
+        <a href="#process" data-cursor="click">Process</a>
+        <a href="#contact" data-cursor="click">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <div class="hero-frame" data-cursor="move">
+          <div class="orb-wrap" aria-hidden="true">
+            <div class="orb"></div>
+            <div class="orb-ring">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <span class="float-word word-one">AI cinema</span>
+            <span class="float-word word-two">image systems</span>
+            <span class="float-word word-four">Silverside</span>
+          </div>
+
+          <p class="eyebrow reveal">Portfolio / Application for SilverSide</p>
+          <h1 id="hero-title" class="hero-title reveal">
+            <span>My Portfolio</span>
+            <span>for</span>
+            <span>Silverside</span>
+            <span>AI Film and</span>
+            <span>Image Production</span>
+          </h1>
+
+          <div class="hero-asides" aria-label="Portfolio highlights">
+            <p class="aside aside-left reveal">
+              <span>Skills:</span>
+              Custom workflows<br />
+              Generative film direction<br />
+              AI image systems<br />
+              Motion + post-production
+            </p>
+            <p class="aside aside-right reveal">
+              <span>Tools:</span>
+              ComfyUI<br />
+              Kling<br />
+              Seedance<br />
+              Nano Banana 2
+            </p>
+          </div>
+        </div>
+
+        <div class="intro-grid">
+          <div class="intro-lead reveal">
+            <p class="hello-line">Hi <span class="wave-hand" aria-hidden="true">👋</span></p>
+            <p class="name-line">I'm Isabella</p>
+            <p class="intro-kicker"><span class="location-pin" aria-hidden="true"></span>Sao Paulo based creative technologist</p>
+          </div>
+          <div class="intro-copy reveal">
+            <p>
+              I built this portfolio to apply to Silverside, with it I hope to show the work I want
+              to do and love to do.
+            </p>
+            <p>
+              I made each piece below with different tools, from ComfyUI workflows and LoRA training
+              to video generation, image editing, audio, 3D, and post-production in Premiere Pro.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="film" class="feature section-shell" aria-labelledby="film-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured short</p>
+          <h2 id="film-title">Freya's Breakfast</h2>
+        </div>
+
+        <article class="film-card reveal" data-cursor="click">
+          <div class="video-placeholder" role="img" aria-label="Video placeholder for Freya's Breakfast">
+            <video controls playsinline preload="metadata" poster="assets/optimized/freyam2-poster.jpg">
+              <source src="assets/optimized/freyam2-1080.mp4" type="video/mp4" />
+              <source src="assets/optimized/freyam2-720.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <div class="video-scan"></div>
+          </div>
+          <div class="film-copy">
+            <p class="large-copy">
+              I made this short specifically for the application, built around a real actor: Freya,
+              my cat. I recorded her purring for the sleeping scene.
+            </p>
+            <p>
+              I produced the video using a range of different tools: Midjourney for the initial cat
+              concept, Flux 2 (on ComfyUI), Nano Banana 2 and GPT Image 2 for some frames, character
+              and object references. Premiere Pro for color correction and editing, Kling 3.0, 3.0
+              Omni and Seedance 2.0 for the video generation, ElevenLabs for audio (some sound
+              effects) and Claude to help me write the prompts.
+            </p>
+            <ul class="tag-list" aria-label="Technology used for Freya's Breakfast">
+              <li>Midjourney</li>
+              <li>Flux 2</li>
+              <li>ComfyUI</li>
+              <li>Nano Banana 2</li>
+              <li>GPT Image 2</li>
+              <li>Premiere Pro</li>
+              <li>Kling 3.0</li>
+              <li>Kling 3.0 Omni</li>
+              <li>Seedance 2.0</li>
+              <li>ElevenLabs</li>
+              <li>Claude</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section id="stills" class="stills section-shell" aria-labelledby="stills-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Seven image systems</p>
+          <h2 id="stills-title">Stills, tests, and visual worlds</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="work-card reveal feature-card" data-cursor="click">
+            <div class="step-carousel marilyn-carousel" data-step-carousel aria-label="Marilyn Monroe process carousel">
+              <div class="step-viewport">
+                <div class="step-track">
+                  <figure class="step-slide marilyn-final-slide">
+                    <div class="step-image real-media">
+                      <picture>
+                        <source
+                          type="image/avif"
+                          srcset="assets/optimized/marilynmain-1000.avif 1000w, assets/optimized/marilynmain-1600.avif 1600w"
+                          sizes="(max-width: 680px) calc(100vw - 28px), 740px"
+                        />
+                        <img src="marilynmain.png" alt="Final Marilyn Monroe clothesline composition" loading="lazy" />
+                      </picture>
+                    </div>
+                    <figcaption><span>Final</span> The resulting image from the work</figcaption>
+                  </figure>
+                  <figure class="step-slide marilyn-process-slide">
+                    <div class="step-image real-media">
+                      <img src="marilynrefs/gettyimages-3224054-68dd80938e6bc.jpg" alt="Marilyn Monroe reference image used for dress extraction" loading="lazy" />
+                    </div>
+                    <figcaption><span>Step 01</span> I gathered photos of Marylin and the different dresses she wore on pictures</figcaption>
+                  </figure>
+                  <figure class="step-slide marilyn-process-slide">
+                    <div class="step-image real-media portrait-media">
+                      <picture>
+                        <source type="image/avif" srcset="assets/optimized/marilyndresshung-720.avif" />
+                        <img src="marilyndresshung.png" alt="Dark Marilyn-style dress hanging on a clothesline" loading="lazy" />
+                      </picture>
+                    </div>
+                    <figcaption><span>Step 02</span> I extarcted the dresses and made a reference image of them hung on a clothes line using my custom comfyui workflow (using nano banana 2)</figcaption>
+                  </figure>
+                  <figure class="step-slide marilyn-process-slide">
+                    <div class="step-image real-media portrait-media">
+                      <picture>
+                        <source type="image/avif" srcset="assets/optimized/marilyindresshung2-720.avif" />
+                        <img src="marilyindresshung2.png" alt="White Marilyn-style dress hanging on a clothesline" loading="lazy" />
+                      </picture>
+                    </div>
+                    <figcaption><span>Step 03</span> I combined all of the images inside a final image with Marylin hanging all of them to dry on this nice scene</figcaption>
+                  </figure>
+                </div>
+              </div>
+              <div class="step-controls">
+                <button type="button" data-step-prev data-cursor="click" aria-label="Previous Marilyn Monroe image">Prev</button>
+                <p data-step-count>1 / 4</p>
+                <button type="button" data-step-next data-cursor="click" aria-label="Next Marilyn Monroe image">Next</button>
+              </div>
+            </div>
+            <div class="work-meta">
+              <p class="work-number">01</p>
+              <h3>Marilyn Monroe Study</h3>
+              <p>This was one of my most elaborate pieces for this application: I extracted references of Marylin using many different dresses, processed the dresses in a custom ComfyUI workflow I made (to extract the dresses), staged them on a clothesline using the same workflow, and assembled the final image with Nano Banana 2 and Seedream 4.5. Then adjusted colors in photoshop.</p>
+              <ul class="tag-list compact">
+                <li>ComfyUI</li>
+                <li>Nano Banana 2</li>
+                <li>Seedream 4.5</li>
+                <li>Photoshop</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="work-card reveal tall" data-cursor="click">
+            <div class="work-image real-media portrait-media">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="assets/optimized/newvillendres-720.avif 720w, assets/optimized/newvillendres-1200.avif 1200w"
+                  sizes="(max-width: 680px) calc(100vw - 28px), 360px"
+                />
+                <img src="NewVillendres.png" alt="Villendres AI jewelry campaign image" loading="lazy" />
+              </picture>
+            </div>
+            <div class="work-meta">
+              <p class="work-number">02</p>
+              <h3>Villendres</h3>
+              <p>I made Villendres.com's art entirely with AI as a freelance project to generate the visuals for every single piece: the hero video, the model concept, and all individual illustrations, except the certificates.</p>
+              <a class="work-link" href="https://villendres.com" target="_blank" rel="noreferrer" data-cursor="click">Visit villendres.com</a>
+              <ul class="tag-list compact">
+                <li>Nano Banana 2</li>
+                <li>Veo 3</li>
+                <li>Seedream 4</li>
+                <li>Affinity Photo</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="work-card reveal tall" data-cursor="click">
+            <div class="work-image real-media portrait-media">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="assets/optimized/thepromise-720.avif 720w, assets/optimized/thepromise-1200.avif 1200w"
+                  sizes="(max-width: 680px) calc(100vw - 28px), 360px"
+                />
+                <img src="ThePromise.PNG" alt="Alien Villendres concept propaganda portrait with sunglasses and a pink ring" loading="lazy" />
+              </picture>
+            </div>
+            <div class="work-meta">
+              <p class="work-number">03</p>
+              <h3>The Promise</h3>
+              <p>I made this as a concept propaganda image for Villendres. I used Midjourney for the alien, Nano Banana for the ring placement, Seedream for refinement, and Affinity Photo for color adjustments.</p>
+              <ul class="tag-list compact">
+                <li>Midjourney</li>
+                <li>Nano Banana 2</li>
+                <li>Seedream</li>
+                <li>Affinity Photo</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="work-card reveal tall" data-cursor="click">
+            <div class="work-image real-media portrait-media">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="assets/optimized/ricercata-720.avif 720w, assets/optimized/ricercata-1200.avif 1200w"
+                  sizes="(max-width: 680px) calc(100vw - 28px), 360px"
+                />
+                <img src="Ricercata.png" alt="Provocative Ricercata fashion image with masked figures around a woman in a blue dress" loading="lazy" />
+              </picture>
+            </div>
+            <div class="work-meta">
+              <p class="work-number">04</p>
+              <h3>Ricercata</h3>
+              <p>I made this as a provocative piece for a clothing store owned by a friend, with an ornate and darker editorial mood.</p>
+              <ul class="tag-list compact">
+                <li>Midjourney</li>
+                <li>Nano Banana 2</li>
+                <li>Photoshop</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="work-card reveal wide" data-cursor="click">
+            <div class="work-image real-media">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="assets/optimized/theblue-1000.avif 1000w, assets/optimized/theblue-1600.avif 1600w"
+                  sizes="(max-width: 680px) calc(100vw - 28px), 740px"
+                />
+                <img src="theblue.png" alt="Woman floating underwater in a blue-lit pool wearing a white dress" loading="lazy" />
+              </picture>
+            </div>
+            <div class="work-meta">
+              <p class="work-number">05</p>
+              <h3>The Blue</h3>
+              <p>Made for the same clothing store as Ricercata, this piece features an actual dress from the store.</p>
+              <ul class="tag-list compact">
+                <li>Flux 2 Pro</li>
+                <li>Nano Banana 2</li>
+                <li>Affinity Photo</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="work-card reveal tall" data-cursor="click">
+            <div class="work-image real-media">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="assets/optimized/caveman-1000.avif 1000w, assets/optimized/caveman-1600.avif 1600w"
+                  sizes="(max-width: 680px) calc(100vw - 28px), 360px"
+                />
+                <img src="caveman.png" alt="Cave painting style image of two running figures" loading="lazy" />
+              </picture>
+            </div>
+            <div class="work-meta">
+              <p class="work-number">06</p>
+              <h3>Caveman</h3>
+              <p>I made this purely for the portfolio with a custom LoRA trained on Flux to generate the painting, then perfected it in Nano Banana 2 and upscaled it into the final cave-painting image.</p>
+              <ul class="tag-list compact">
+                <li>Flux</li>
+                <li>Nano Banana 2</li>
+                <li>Upscaling workflows</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="work-card reveal feature-card" data-cursor="click">
+            <div class="work-image real-media">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="assets/optimized/meltingsouls-1000.avif 1000w, assets/optimized/meltingsouls-1600.avif 1600w"
+                  sizes="(max-width: 680px) calc(100vw - 28px), 740px"
+                />
+                <img src="meltingsouls.PNG" alt="Isabella in a surreal melting financial office scene" loading="lazy" />
+              </picture>
+            </div>
+            <div class="work-meta">
+              <p class="work-number">07</p>
+              <h3>Melting Souls</h3>
+              <p>I made this for the application as a self-portrait in the office while working in finance. I used Midjourney and Nano Banana 2.</p>
+              <ul class="tag-list compact">
+                <li>Midjourney</li>
+                <li>Nano Banana 2</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="process" class="process section-shell" aria-labelledby="process-title" data-cursor="wait">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About me</p>
+          <h2 id="process-title">How I work</h2>
+        </div>
+        <div class="process-grid">
+          <p class="statement reveal">
+            I follow AI releases closely and usually test new tools the day they are out.
+            I create across image, video, audio, 3D, LoRA training, and post-production, adapting myself and the tools I know and learn to bring the pieces I'm working on to life. I adapt my process to each one of the pieces I'm producing to make sure I get the best possible version of it.
+          </p>
+        </div>
+        <p class="capability-intro reveal">Bellow are some skills I have and the tools I use on a daily basis.</p>
+        <div class="capability-grid reveal">
+          <article>
+            <p class="eyebrow">Skills</p>
+            <ul class="tag-list">
+              <li>Custom workflows</li>
+              <li>Generative film direction</li>
+              <li>AI image systems</li>
+              <li>Prompting + iteration</li>
+              <li>Compositing</li>
+              <li>Color + post-production</li>
+              <li>Tool research + fast adoption</li>
+              <li>+ more</li>
+            </ul>
+          </article>
+          <article>
+            <p class="eyebrow">Tools</p>
+            <ul class="tag-list">
+              <li>ComfyUI</li>
+              <li>Nano Banana 2</li>
+              <li>Midjourney</li>
+              <li>Kling 3.0 / Omni</li>
+              <li>Seedance</li>
+              <li>GPT Image 2</li>
+              <li>ElevenLabs</li>
+              <li>Runway</li>
+              <li>Affinity Photo</li>
+              <li>Photoshop</li>
+              <li>Premiere Pro</li>
+              <li>LoRA + upscaling workflows</li>
+              <li>+ more</li>
+            </ul>
+          </article>
+        </div>
+        <div class="cursor-note reveal">
+          <p>Here are the 5 cursors I made with GPT Image 2 and Photoshop for this website :)</p>
+          <div class="cursor-grid">
+            <article class="cursor-tile" data-cursor="default">
+              <img src="1.Normal.png" alt="Normal custom cursor" />
+              <span>Normal</span>
+            </article>
+            <article class="cursor-tile" data-cursor="move">
+              <img src="2.Move.png" alt="Move custom cursor" />
+              <span>Move</span>
+            </article>
+            <article class="cursor-tile" data-cursor="wait">
+              <img src="3.Wait.png" alt="Wait custom cursor" />
+              <span>Wait</span>
+            </article>
+            <article class="cursor-tile" data-cursor="help">
+              <img src="4.Help_Select.png" alt="Help select custom cursor" />
+              <span>Help / Select</span>
+            </article>
+            <article class="cursor-tile" data-cursor="click">
+              <img src="5.Click.png" alt="Click custom cursor" />
+              <span>Click</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="closing section-shell reveal" aria-labelledby="closing-title">
+        <p class="eyebrow">For Allie, Chris and Silverside</p>
+        <h2 id="closing-title">I would love to work on the next impossible production and make it real.</h2>
+        <p>
+          This is my portfolio and application for Silverside, I hope you like it.
+        </p>
+        <p>
+          I'm a creative looking to move from finance into the work I care about the most. If you like
+          the portfolio, let's talk. Below is my number and email.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:isabellarodriguesdeoliveira@hotmail.com" data-cursor="click">isabellarodriguesdeoliveira@hotmail.com</a>
+          <a href="https://wa.me/17864497018" target="_blank" rel="noreferrer" data-cursor="click">Whatsapp: +1 (786) 449 7018</a>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="lightbox" aria-label="Expanded portfolio image">
+      <button class="lightbox-close" type="button" data-lightbox-close data-cursor="click" aria-label="Close image viewer">Close</button>
+      <div class="lightbox-shell">
+        <div class="lightbox-media">
+          <img src="" alt="" data-lightbox-image />
+        </div>
+        <aside class="lightbox-copy">
+          <p class="eyebrow" data-lightbox-count></p>
+          <h2 data-lightbox-title></h2>
+          <p data-lightbox-description></p>
+          <p class="lightbox-step" data-lightbox-step></p>
+          <ul class="tag-list compact" data-lightbox-tags></ul>
+          <div class="lightbox-actions">
+            <button type="button" data-lightbox-prev data-cursor="click">Previous</button>
+            <button type="button" data-lightbox-next data-cursor="click">Next</button>
+          </div>
+        </aside>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
